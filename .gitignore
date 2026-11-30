@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+# never commit saves or backups
+Saves/
+backups/
+memory_*.json
